@@ -5,32 +5,87 @@
     <title>DOM Assignment #4 - classList</title>
     <script src="script.js" async></script>
     <style>
-    body {
-     font-family: Arial, sans-serif;
-       padding: 20px;
+        /* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
- /* Highlight Class */
-
- .highlight {
-     background-color: yellow;
-     color: red;
-     font-weight: bold;
+/* Body Style */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+    transition: 0.4s ease;
 }
 
- /* Active Button */
+/* Heading */
+h2 {
+    margin-bottom: 30px;
+    font-size: 28px;
+    color: #222;
+    animation: fadeIn 1s ease-in-out;
+}
 
-    .active-btn {
-     background-color: green;
-     color: white;
- }
+/* Paragraph */
+#myPara {
+    padding: 15px 25px;
+    background: white;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
 
- /* Dark Mode */
- 
- .dark-mode {
-     background-color: black;
-     color: white;
- }
+/* Highlight Class */
+.highlight {
+    background-color: yellow;
+    color: red;
+    font-weight: bold;
+    transform: scale(1.05);
+}
+
+/* Buttons General Style */
+button {
+    margin: 8px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    background: #2c3e50;
+    color: white;
+    transition: 0.3s ease;
+}
+
+/* Hover Effect */
+button:hover {
+    transform: translateY(-3px);
+    background: #1abc9c;
+}
+
+/* Active Button */
+.active-btn {
+    background: #27ae60 !important;
+    box-shadow: 0 0 10px #27ae60;
+}
+
+/* Dark Mode */
+.dark-mode {
+    background: #121212;
+    color: white;
+}
+
+.dark-mode #myPara {
+    background: #1e1e1e;
+    color: white;
+}
     </style>
 </head>
 <body>
@@ -45,12 +100,10 @@
     <button id="toggleBtn">Toggle Highlight</button>
     <button id="checkBtn">Check Highlight</button>
 
-    <hr>
 
     <!-- Active Button -->
     <button id="buyBtn">Buy Now</button>
 
-    <hr>
 
     <!-- Dark Mode -->
     <button id="darkBtn">Dark Mode</button>
